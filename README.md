@@ -270,3 +270,10 @@ Tests verify:
 - Recursive directory baseline generation.
 - Export audit reports in PDF format.
 - Optional HMAC baseline signing with user password.
+
+---
+
+## 11. Author
+
+- **Author:** [Vivek Rathod](https://vivekrathod-portfolio.vercel.app/)
+- **Case Study:** [File Integrity Checker](https://vivekrathod-portfolio.vercel.app/projects/file-integrity-checker)
